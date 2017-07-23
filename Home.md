@@ -35,7 +35,7 @@
 [hadoop-dfs-2.7.1.jar](https://mirrors.tuna.tsinghua.edu.cn/apache/hadoop/common/hadoop-2.7.1/)  
 [hadoop-mapreduce-client-core-2.7.1.jar](https://mirrors.tuna.tsinghua.edu.cn/apache/hadoop/common/hadoop-2.7.1/)
 
-![JarDependence](https://github.com/zyad86/JinYongArena/blob/master/wiki-src/Jardependence.jpg?raw=true)
+![JarDependence](https://github.com/zyad86/JinYongArena/blob/master/wiki-src/Jardependence.jpg?raw=true)  
 带依赖打包运行在2.7.1的hadoop集群即可
 
 ## 实验进展流程图：
@@ -167,7 +167,7 @@ Gephi总体结果:
 主要角色：  
 ![Gephi-MainChara](https://github.com/zyad86/JinYongArena/blob/master/wiki-src/Gephi-MainChara.jpg?raw=true)
 
-一些局部图 鹿鼎记
+一些局部图 鹿鼎记  
 ![Gephi-Ludingji](https://github.com/zyad86/JinYongArena/blob/master/wiki-src/Gephi-Ludingji.jpg?raw=true)
 
 神雕侠侣  
@@ -207,3 +207,4 @@ MissAngel		| 主要完成小说中文分词功能，LPA部分Debug，实验报�
 > [基于15本金庸小说的人物关系图挖掘  MapReduce-JinYongsWorld  -sunfvrise 代码框架结构很好 分成三个模块](https://github.com/sunfvrise/MapReduce-JinYongsWorld)  
 > 《深入理解大数据》机械工业出版社，黄宜华，苗凯翔  
 > [PIG标签传播算法和超级英雄们的社区发现](http://www.cnphp6.com/archives/24136)
+
